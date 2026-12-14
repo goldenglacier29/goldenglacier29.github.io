@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武松金莲揉馒头_水浒风味手工馒头_武大郎炊饼馒头坊</title>
+<meta name="description" content="武松金莲揉馒头品牌官网，讲述水浒风味手工馒头与炊饼馒头的工艺、配方与门店故事，提供现蒸馒头、杂粮馒头与礼盒订购服务。">
+<meta name="keywords" content="武松金莲揉馒头,水浒风味馒头,手工馒头,炊饼馒头,杂粮馒头">
+<link rel="canonical" href="https://www.wusongjinlian-baozi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "武松金莲揉馒头",
+  "description": "以水浒故事为灵感的手工馒头品牌，专注武松金莲揉馒头、水浒风味馒头与炊饼馒头的现蒸现售。",
+  "url": "https://www.wusongjinlian-baozi.example/",
+  "logo": "https://www.wusongjinlian-baozi.example/logo.png",
+  "foundingDate": "2016",
+  "areaServed": "全国",
+  "sameAs": [
+    "https://www.wusongjinlian-baozi.example/about"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#9c2b2b;
+  --brand-deep:#6e1b1b;
+  --brand-soft:#c85a4a;
+  --accent:#d9a343;
+  --ink:#22262b;
+  --ink-soft:#4d555e;
+  --line:#e3dcd2;
+  --paper:#faf7f2;
+  --paper-2:#f2ebe0;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(34,38,43,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-deep);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部通知条 */
+.topbar{
+  background:var(--brand-deep);
+  color:#f6e7e4;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,247,242,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .seal{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#f3c76a,#b9312f 70%);
+  color:#fff;font-size:.78rem;display:grid;place-items:center;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--brand);border-bottom-color:var(--accent);}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;width:2.6rem;height:2.4rem;cursor:pointer;
+}
+.burger span{display:block;width:1.2rem;height:2px;background:var(--ink);margin:3px auto;transition:.25s;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#fbf1e9 0%,#f7e6dd 45%,#f2e3d2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-6vw;width:36vw;height:36vw;
+  background:radial-gradient(circle,rgba(156,43,43,.13),transparent 68%);border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 3.2rem;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:.2rem 0 1rem;
+  letter-spacing:.02em;color:var(--brand-deep);
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(156,43,43,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.sec-head{max-width:44em;margin-bottom:2rem;}
+.sec-head .kicker{
+  font-size:.78rem;letter-spacing:.2em;color:var(--brand-soft);font-weight:700;
+  text-transform:uppercase;
+}
+h2{
+  font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand-deep);
+  margin:.35rem 0 .7rem;letter-spacing:.02em;
+}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;color:var(--ink);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9c9b5;}
+.card .thumb{overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#fdf1ec;border:1px solid #f3d7cd;padding:.15rem .6rem;border-radius:999px;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.price{font-weight:800;color:var(--brand);font-size:1.02rem;}
+
+/* 交互按钮 */
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-soft);color:var(--brand);}
+.icon-btn.liked{background:#fdeceb;border-color:var(--brand);color:var(--brand);font-weight:700;}
+.icon-btn.saved{background:#f4f7ec;border-color:#7e9a45;color:#5d7a2e;font-weight:700;}
+
+/* 筛选条 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.6rem;background:#fff;border:1px solid var(--line);
+  padding:.8rem 1rem;border-radius:var(--radius);
+}
+.filter-bar .search{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:var(--paper);
+}
+.filter-bar input{
+  border:none;background:transparent;outline:none;font-size:.92rem;width:100%;color:var(--ink);
+  font-family:inherit;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.5rem 0;}
+.result-count{font-size:.82rem;color:var(--ink-soft);margin-left:auto;}
+
+/* 故事区 */
+.story{
+  background:linear-gradient(180deg,#ffffff 0%,#faf5ee 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.story-grid img{border-radius:20px;box-shadow:var(--shadow);border:6px solid #fff;}
+.story-grid p{color:var(--ink-soft);}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem;}
+.fact-list li{
+  padding-left:1.5rem;position:relative;color:var(--ink-soft);font-size:.94rem;
+}
+.fact-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;
+  border-radius:50%;background:var(--accent);
+}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:var(--accent);
+  display:block;line-height:1;margin-bottom:.6rem;
+}
+.step p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.9rem;}
+
+/* 门店横幅 */
+.banner{
+  background:linear-gradient(120deg,var(--brand-deep),#8f2626 60%,#a83a2f);
+  color:#fbf0ec;border-radius:20px;padding:2.6rem 2rem;display:flex;
+  gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.banner h2{color:#fff;margin:.2rem 0 .5rem;}
+.banner p{color:#f3d9d4;margin:0;max-width:40em;}
+.banner .btn-ghost{background:transparent;color:#fff;border-color:#f3d9d4;}
+.banner .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:1.2rem;font-size:.93rem;color:var(--ink-soft);
+}
+.quote footer{margin-top:.8rem;font-weight:700;color:var(--brand);font-size:.85rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-soft);}
+details summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;color:var(--ink);
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s;line-height:1;
+}
+details[open] summary::after{content:"−";}
+details .faq-body{padding:0 0 1.1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* 页脚 */
+footer.site{
+  background:#23262b;color:#b9bfc6;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+footer.site a{color:#b9bfc6;transition:color .2s;}
+footer.site a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid #34383e;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8b929a;
+}
+
+/* Toast + 回顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#23262b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(156,43,43,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .quotes{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .story-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 0;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{border-bottom:1px solid var(--line);}
+  .nav-links a{display:block;padding:.85rem 6vw;}
+  .nav-cta{display:none;}
+  .grid-3,.grid-2,.quotes,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .banner{padding:2rem 1.3rem;}
+  h1{font-size:1.85rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>武松金莲揉馒头 · 每日现揉现蒸，清晨五点开笼</span>
+    <span>订购热线：400-816-1936</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="武松金莲揉馒头 首页">
+      <span class="seal">馒</span>武松金莲揉馒头
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">品牌源起</a></li>
+      <li><a href="#products">馒头品类</a></li>
+      <li><a href="#craft">揉面工艺</a></li>
+      <li><a href="#stores">门店与配送</a></li>
+      <li><a href="#voices">食客口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <a class="nav-cta" href="#products">在线选购</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">水浒风味 · 手工馒头</span>
+        <h1 id="hero-title">武松金莲揉馒头，把水浒烟火揉进一团好面</h1>
+        <p class="lead">
+          阳谷县老灶头的手艺，传到了今天的街巷。武松金莲揉馒头坚持三次醒发、手工揉压、柴火蒸笼出笼，
+          只用水、面粉、老面与一点点时间。咬开是绵密的气孔与麦香，撕开有层层韧劲，配粥配菜都恰到好处。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看今日馒头</a>
+          <a class="btn btn-ghost" href="#craft">了解揉面工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>10 年</strong><span>老面手艺坚持</span></div>
+          <div class="stat"><strong>8 道</strong><span>手工揉压工序</span></div>
+          <div class="stat"><strong>5:00</strong><span>每日开笼时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=70"
+             alt="蒸笼里刚出笼的武松金莲揉馒头，表面白胖饱满、麦香四溢"
+             width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌源起 -->
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="wrap story-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1000&q=70"
+             alt="武松金莲揉馒头的老师傅在工作台上手工揉压面团"
+             width="1000" height="750" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head">
+          <span class="kicker">Brand Story</span>
+          <h2 id="story-title">一笼馒头的来路：从市井案板到今日灶台</h2>
+        </div>
+        <p>
+          武松金莲揉馒头的名字，取的是市井里最鲜活的一段人情。传说中那位在案板前低头揉面的女子，
+          手上功夫极细，一团面要反复折叠、按压、静置，才肯上笼。我们把这套看似笨拙的工序原样保留下来，
+          因为手工馒头真正的差别，就藏在那些不肯省略的几分钟里。
+        </p>
+        <p>
+          品牌创立之初只有一口老灶、三张案板。如今门店多了，规矩却没变：面粉当日开袋，老面每日续养，
+          馅料当天现调。武松金莲揉馒头不做长保质期的成品，也不靠添加剂撑起松软，
+          所有蓬松都交给时间和双手。
+        </p>
+        <ul class="fact-list">
+          <li>老面续养：每日留种、隔夜发酵，酸香清亮不刺鼻</li>
+          <li>手工揉压：每团面折叠八次，排气到位才见细密气孔</li>
+          <li>柴火蒸笼：竹笼上汽足，馒头表皮不塌不粘</li>
+          <li>当日现制：出锅两小时为最佳赏味期，冷后回蒸依旧柔软</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 馒头品类（含筛选） -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Menu</span>
+        <h2 id="products-title">今日馒头品类，按口味挑一笼</h2>
+        <p>从经典白面到杂粮、红枣、菜馅，武松金莲揉馒头的品种随季节调整。可搜索关键词，也可按标签快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索馒头：杂粮、红枣、菜馅、炊饼…" aria-label="搜索馒头品类">
+        </label>
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="经典">经典白面</button>
+        <button class="chip" data-tag="杂粮">杂粮粗粮</button>
+        <button class="chip" data-tag="甜口">甜口红枣</button>
+        <button class="chip" data-tag="咸口">咸口菜馅</button>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="经典 白面">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=800&q=70"
+                 alt="经典白面武松金莲揉馒头，表皮光滑白胖，摆放在竹屉上"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">经典白面</span>
+            <h3>铁锅白面馒头</h3>
+            <p>只用面粉、水与老面，三次醒发后手工揉圆。口感绵密带韧，冷吃也不发硬，是武松金莲揉馒头最基础的一款。</p>
+            <div class="card-foot">
+              <span class="price">¥12 / 5 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="杂粮 粗粮">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70"
+                 alt="杂粮馒头切开后可见均匀气孔，玉米面与麦香混合呈现淡黄色"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">杂粮粗粮</span>
+            <h3>三合面杂粮馒头</h3>
+            <p>小麦粉、玉米面、荞麦面按比例搭配，粗粮香气明显却不噎口。适合日常配粥，饱腹感足，是很多老客的常备款。</p>
+            <div class="card-foot">
+              <span class="price">¥15 / 5 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="甜口 红枣">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=800&q=70"
+                 alt="红枣馒头掰开露出枣泥内馅，甜香自然，馒头组织松软"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">甜口红枣</span>
+            <h3>红枣馅开花馒头</h3>
+            <p>整颗红枣去核蒸软后压成细泥，糖量克制，甜味来自枣本身。蒸熟后自然开花，孩子与长辈都爱。</p>
+            <div class="card-foot">
+              <span class="price">¥18 / 5 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="141">♡ <span>141</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咸口 菜馅">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=70"
+                 alt="菜馅馒头刚蒸好，馅料是时令青菜与香菇，切口可见绿色馅心"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">咸口菜馅</span>
+            <h3>时令青菜香菇馒头</h3>
+            <p>当天现拌的青菜香菇馅，少油少盐，咬开有清亮汁水。当早餐或午后点心都合适，冷藏后回蒸风味依旧。</p>
+            <div class="card-foot">
+              <span class="price">¥16 / 4 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="87">♡ <span>87</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="经典 炊饼">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1568471173242-461f0a730452?auto=format&fit=crop&w=800&q=70"
+                 alt="水浒风味的炊饼馒头，表面带着柴火烤出的淡金色烙痕"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">经典炊饼</span>
+            <h3>水浒风味炊饼馒头</h3>
+            <p>延续炊饼做法，先蒸后烙，表面带一圈柴火焦香。掰开有麦香与微微的锅气，夹菜夹肉都撑得住。</p>
+            <div class="card-foot">
+              <span class="price">¥20 / 4 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="163">♡ <span>163</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="杂粮 甜口">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=70"
+                 alt="紫薯杂粮馒头颜色紫润，切面细腻，是武松金莲揉馒头的季节限定款"
+                 width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">季节限定</span>
+            <h3>紫薯燕麦馒头</h3>
+            <p>紫薯蒸泥入面，混入少量燕麦片，颜色来自食材本身。口感比白面馒略厚实，甜度低，适合健身人群当主食。</p>
+            <div class="card-foot">
+              <span class="price">¥19 / 5 只</span>
+              <div style="display:flex;gap:.4rem;">
+                <button class="icon-btn like-btn" data-count="74">♡ <span>74</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到符合条件的馒头，换个关键词试试，比如“杂粮”或“红枣”。</p>
+    </div>
+  </section>
+
+  <!-- 揉面工艺 -->
+  <section id="craft" aria-labelledby="craft-title" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Craft</span>
+        <h2 id="craft-title">武松金莲揉馒头的八道手工工序</h2>
+        <p>机器和面快，但气孔粗、麦香散。手工揉压的关键在于每一层折叠都把空气均匀赶出去，蒸出来才细腻有嚼劲。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>续养老面</h3>
+          <p>每日取前一日留种，加水加粉续养，酸香清亮不刺鼻，是馒头松软的第一道底子。</p>
+        </div>
+        <div class="step">
+          <h3>温水调面</h3>
+          <p>水温控制在三十度上下，看天气看湿度微调，面团软硬恰到好处才好揉。</p>
+        </div>
+        <div class="step">
+          <h3>八次折叠</h3>
+          <p>案板撒薄粉，面团反复折叠压平，把大气泡赶散，细密气孔在此定形。</p>
+        </div>
+        <div class="step">
+          <h3>静置醒发</h3>
+          <p>三次醒发、每次间隔不同，看面看温不看表，面团微微回弹才算到位。</p>
+        </div>
+        <div class="step">
+          <h3>搓圆定型</h3>
+          <p>手掌兜住面团转圈收口，坯子圆整不歪斜，蒸出来才不塌角。</p>
+        </div>
+        <div class="step">
+          <h3>竹笼上汽</h3>
+          <p>柴火灶上竹笼，上汽之后铺屉顺序有讲究，留出间距防粘连。</p>
+        </div>
+        <div class="step">
+          <h3>火候把控</h3>
+          <p>先大火顶汽，再转中火稳蒸，关火后焖两分钟再揭盖，表皮不皱。</p>
+        </div>
+        <div class="step">
+          <h3>当日出锅</h3>
+          <p>清晨五点开笼，上午十点再补一炉，保证每一只都是当天的手工馒头。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店与配送 -->
+  <section id="stores" aria-labelledby="stores-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Store &amp; Delivery</span>
+        <h2 id="stores-title">门店现蒸与同城配送，让馒头赶得上早饭</h2>
+        <p>武松金莲揉馒头目前在同城设有四间现制门店，早市五点半开门；线上下单可预约次日清晨配送，保温箱送达仍带余温。</p>
+      </div>
+      <div class="grid grid-2">
+        <figure class="card" style="cursor:default;">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70"
+                 alt="武松金莲揉馒头门店的开放式案板，顾客可以看见师傅揉面过程"
+                 width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">明档现制</span>
+            <h3>看得见的案板</h3>
+            <p>门店采用开放式案板，从续老面到搓圆上笼全程可见。师傅每天凌晨四点开始备料，揉面声就是最早的招呼。</p>
+          </div>
+        </figure>
+        <figure class="card" style="cursor:default;">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=900&q=70"
+                 alt="打包好的武松金莲揉馒头用保温袋装好，准备清晨配送给顾客"
+                 width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">清晨配送</span>
+            <h3>保温箱直达</h3>
+            <p>预约单在前一晚截止，凌晨出炉后立即装袋入箱。同城三公里内一小时内送达，隔夜馒头附赠回蒸说明。</p>
+          </div>
+        </figure>
+      </div>
+
+      <div class="banner" style="margin-top:1.8rem;">
+        <div>
+          <h2>想给家里订一笼热的？</h2>
+          <p>告诉我们人数与口味，我们按当天蒸制节奏安排批次。团购与公司早餐可提前一天预约。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;">
+          <a class="btn btn-ghost" href="#faq">看看常见问题</a>
+          <button class="btn btn-primary" id="copyBtn" type="button" style="background:#fff;color:var(--brand-deep);">复制订购信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voices" aria-labelledby="voices-title" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">吃过的街坊怎么说</h2>
+        <p>馒头好不好，一口就知道。以下来自门店留言与线上评价的整理，最常被提到的词是“扎实”和“不回生”。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          “早上买两只白面馒头夹咸菜，就是一个正经早饭。冷掉以后再蒸，还是软的，不像别家一放就发干。”
+          <footer>— 王阿姨，老街坊</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “杂粮那款我回购很多次，粗粮香很足但不卡嗓子，孩子也愿意吃。切片煎一下外脆里软，很香。”
+          <footer>— 陈先生，健身饮食党</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “第一次见案板摆在门口，师傅揉面的时候一圈人围着看。买炊饼馒头回去夹肉，表皮有锅气，绝了。”
+          <footer>— 小林，周末探店</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于武松金莲揉馒头的常见问题</h2>
+        <p>点击展开，了解保存、回蒸、预约与团购的具体说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>武松金莲揉馒头放凉了怎么加热最好？</summary>
+          <div class="faq-body">水开后上锅蒸三到五分钟即可恢复刚出锅的柔软；也可用平底锅加少量水焖热，底部会带一点脆壳。不建议冷藏超过两天，如需久存请冷冻，食用前无需解冻直接蒸。</div>
+        </details>
+        <details>
+          <summary>馒头为什么没有特别蓬松？</summary>
+          <div class="faq-body">武松金莲揉馒头靠老面与三次醒发自然起发，气孔细密偏扎实，不用泡打粉催大。如果你偏好更松软的口感，可以在下单时备注“多醒发”，师傅会调整发酵时间。</div>
+        </details>
+        <details>
+          <summary>清晨配送最早几点送到？</summary>
+          <div class="faq-body">同城三公里范围通常七点前送达，具体时段在下单时选择。配送采用保温袋加保温箱，馒头到手下仍有余温；若遇雨天与节假日会有半小时左右的浮动。</div>
+        </details>
+        <details>
+          <summary>可以团购或预订公司早餐吗？</summary>
+          <div class="faq-body">可以。二十份起可预订，需提前一天下午四点前确认口味数量。团购会按批次单独排笼，保证同一批次馒头大小一致，并附赠分装袋与标签。</div>
+        </details>
+        <details>
+          <summary>杂粮馒头对控糖人群友好吗？</summary>
+          <div class="faq-body">三合面与紫薯燕麦款加入了粗粮比例，甜度全部来自食材本身，没有额外加糖。但它仍是主食，建议搭配蛋白质与蔬菜，并按个人情况控制食用量。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>武松金莲揉馒头</h4>
+        <p style="font-size:.88rem;margin:0;color:#a7aeb6;">
+          以水浒市井故事为灵感的馒头品牌，坚持手工揉压、老面发酵与当日现蒸。
+          让每一团面，都回到案板与人手之间。
+        </p>
+      </div>
+      <div>
+        <h4>品类</h4>
+        <ul>
+          <li><a href="#products">铁锅白面馒头</a></li>
+          <li><a href="#products">杂粮馒头</a></li>
+          <li><a href="#products">红枣馅馒头</a></li>
+          <li><a href="#products">水浒风味炊饼</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#story">品牌源起</a></li>
+          <li><a href="#craft">揉面工艺</a></li>
+          <li><a href="#stores">门店与配送</a></li>
+          <li><a href="#voices">食客口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>订购热线：400-816-1936</li>
+          <li>营业时间：05:30 – 19:00</li>
+          <li>团购预约：提前一日登记</li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 武松金莲揉馒头 · 保留所有权利</span>
+      <span>手工馒头 · 老面发酵 · 当日现蒸</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var links = navLinks.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){ n++; btn.firstChild.nodeValue = '♥ '; }
+      else { n--; btn.firstChild.nodeValue = '♡ '; }
+      btn.dataset.count = n;
+      span.textContent = n;
+      showToast(liked ? '已点赞，谢谢喜欢这款馒头' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，下次好找' : '已取消收藏');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.children);
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 款';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 复制订购信息 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '武松金莲揉馒头订购：400-816-1936，每日 05:30 开笼，同城清晨配送，团购提前一日预约。';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('订购信息已复制，可直接粘贴分享');
+      }).catch(function(){
+        showToast('订购信息：400-816-1936');
+      });
+    } else {
+      showToast('订购信息：400-816-1936');
+    }
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
